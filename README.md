@@ -1,4 +1,4 @@
-# CSA0209 – C Programming | Assignment 2 (CO2)
+# CSA0209 – C Programming | Assignment 1
 
 **Topic:** Expression Analysis, Decision Engineering and Iterative Control
 
