@@ -1,0 +1,11 @@
+Example input:
+3
+5
+10
+-2
+
+Example output:
+Total Fare = 75.00
+Loop Iterations = 3
+Condition Evaluations = 3
+Validation Calls = 3

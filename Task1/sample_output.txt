@@ -1,0 +1,11 @@
+Example input:
+10
+5
+1
+1
+
+Example output:
+Basic Fare = 50.00
+Surcharge = 5.00
+Concession = 10.00
+Final Fare = 45.00

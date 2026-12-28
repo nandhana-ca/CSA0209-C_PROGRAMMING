@@ -1,0 +1,11 @@
+Example input:
+4
+5
+10
+-2
+0
+
+Example output:
+Records examined = 4
+Valid Records = 2
+Total Fare = 75.00

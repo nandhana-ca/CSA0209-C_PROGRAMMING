@@ -1,0 +1,8 @@
+task2_ifelse example:
+Enter distance in km: 10
+Passenger category (1-Student, 2-General): 1
+Fare = 64.00
+
+task2_switch example:
+Enter category (1-Short, 2-Medium, 3-Long): 2
+Medium Distance: Rs.8 per km
