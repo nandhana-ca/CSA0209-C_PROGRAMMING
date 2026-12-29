@@ -1,23 +1,30 @@
-# CSA02 – External Assignment: Experiment 12 and 13
+# Experiment 14: Swap Two Numbers Without a Temporary Variable
 
-## Files
-- `Exp12_Bitwise_Operators/bitwise_operators.c`
-- `Exp13_Even_Odd_Bitwise_AND/even_odd_bitwise_and.c`
+## Aim
+To write a C program to swap two numbers without using a temporary variable.
 
-## Software
-C compiler (GCC recommended), Visual Studio Code.
+## Algorithm
+1. Start.
+2. Read two numbers, `a` and `b`.
+3. Add the numbers and store the result in `a`.
+4. Subtract `b` from `a` and store the result in `b`.
+5. Subtract the new `b` from `a` and store the result in `a`.
+6. Display the swapped values.
+7. Stop.
 
-## Compile and run
-Experiment 12:
-```bash
-gcc bitwise_operators.c -o bitwise_operators
+## C Program
+See `exp14_swap.c`.
+
+## Sample Output
+```text
+Enter two numbers: 10 20
+After swapping:
+First number = 20
+Second number = 10
 ```
-Experiment 13:
-```bash
-gcc even_odd_bitwise_and.c -o even_odd_bitwise_and
-```
-On Windows PowerShell, run the generated executable with `.\program_name.exe`.
 
-## Summary
-Experiment 12 demonstrates bitwise AND, OR, XOR, NOT, left shift and right shift.
-Experiment 13 checks even or odd by evaluating `(num & 1) == 0`.
+## Result
+Thus, the two numbers were swapped successfully without using a temporary variable.
+
+## Note
+The addition/subtraction method is suitable for ordinary small integer inputs. Very large values may cause integer overflow.

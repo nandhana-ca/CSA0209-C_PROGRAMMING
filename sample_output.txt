@@ -1,0 +1,4 @@
+Enter two numbers: 10 20
+After swapping:
+First number = 20
+Second number = 10
