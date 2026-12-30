@@ -1,30 +1,35 @@
-# Experiment 14: Swap Two Numbers Without a Temporary Variable
+# Online Shopping – C Programming
 
-## Aim
-To write a C program to swap two numbers without using a temporary variable.
+## Formula
+Final Price = Price - (Price * Discount / 100) + Shipping Charges
 
-## Algorithm
-1. Start.
-2. Read two numbers, `a` and `b`.
-3. Add the numbers and store the result in `a`.
-4. Subtract `b` from `a` and store the result in `b`.
-5. Subtract the new `b` from `a` and store the result in `a`.
-6. Display the swapped values.
-7. Stop.
+## Compile
+gcc online_shopping.c -o online_shopping
 
-## C Program
-See `exp14_swap.c`.
+## Run (Windows PowerShell)
+.\online_shopping.exe
 
-## Sample Output
-```text
-Enter two numbers: 10 20
-After swapping:
-First number = 20
-Second number = 10
-```
+## Sample Input 1
+1000 10 50
+900 5 30
+950 10 20
 
-## Result
-Thus, the two numbers were swapped successfully without using a temporary variable.
+## Sample Output 1
+950
+885
+875
+Amazon
 
-## Note
-The addition/subtraction method is suitable for ordinary small integer inputs. Very large values may cause integer overflow.
+## Sample Input 2
+1000 10 50
+1000 10 50
+1000 10 50
+
+## Sample Output 2
+950
+950
+950
+Flipkart
+
+The comparison uses <= so ties follow the required priority:
+Flipkart, then Snapdeal, then Amazon.
