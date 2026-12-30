@@ -1,40 +1,40 @@
-# Trendy Number – C Programming Assignment
+# C Programming – Palindrome Number and GCD/LCM
 
-## Problem
-A number is a Trendy Number if it is a three-digit number and its middle digit is divisible by 3.
+This folder contains two independent C programs.
 
-## Logic
-- Check whether the number is between 100 and 999.
-- Extract the middle digit using `(num / 10) % 10`.
-- Check whether the middle digit is divisible by 3.
-- Print `Trendy Number` if both conditions are true; otherwise print `Not a Trendy Number`.
-
-## Compile
+## 1. Palindrome Number
+Compile:
 ```bash
-gcc trendy_number.c -o trendy_number
+gcc palindrome_number.c -o palindrome_number
 ```
-
-## Run (Windows PowerShell)
+Run in Windows PowerShell:
 ```powershell
-.\trendy_number.exe
+.\palindrome_number.exe
 ```
+Sample input: `121`
+Sample output: `Palindrome Number`
 
-## Sample Input 1
-```text
-132
+Sample input: `123`
+Sample output: `Not a Palindrome Number`
+
+## 2. GCD and LCM
+Compile:
+```bash
+gcc gcd_lcm.c -o gcd_lcm
 ```
-
-## Sample Output 1
-```text
-Trendy Number
+Run in Windows PowerShell:
+```powershell
+.\gcd_lcm.exe
 ```
-
-## Sample Input 2
+Sample input: `12 18`
+Sample output:
 ```text
-156
+GCD = 6
+LCM = 36
 ```
-
-## Sample Output 2
+Sample input: `15 20`
+Sample output:
 ```text
-Not a Trendy Number
+GCD = 5
+LCM = 60
 ```
