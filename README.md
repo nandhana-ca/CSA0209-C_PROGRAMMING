@@ -1,35 +1,40 @@
-# Online Shopping – C Programming
+# Trendy Number – C Programming Assignment
 
-## Formula
-Final Price = Price - (Price * Discount / 100) + Shipping Charges
+## Problem
+A number is a Trendy Number if it is a three-digit number and its middle digit is divisible by 3.
+
+## Logic
+- Check whether the number is between 100 and 999.
+- Extract the middle digit using `(num / 10) % 10`.
+- Check whether the middle digit is divisible by 3.
+- Print `Trendy Number` if both conditions are true; otherwise print `Not a Trendy Number`.
 
 ## Compile
-gcc online_shopping.c -o online_shopping
+```bash
+gcc trendy_number.c -o trendy_number
+```
 
 ## Run (Windows PowerShell)
-.\online_shopping.exe
+```powershell
+.\trendy_number.exe
+```
 
 ## Sample Input 1
-1000 10 50
-900 5 30
-950 10 20
+```text
+132
+```
 
 ## Sample Output 1
-950
-885
-875
-Amazon
+```text
+Trendy Number
+```
 
 ## Sample Input 2
-1000 10 50
-1000 10 50
-1000 10 50
+```text
+156
+```
 
 ## Sample Output 2
-950
-950
-950
-Flipkart
-
-The comparison uses <= so ties follow the required priority:
-Flipkart, then Snapdeal, then Amazon.
+```text
+Not a Trendy Number
+```
